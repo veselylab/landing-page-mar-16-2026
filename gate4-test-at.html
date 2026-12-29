@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TEST B: Elektroinstallation (AT)</title>
+<style>body { font-family: system-ui, sans-serif; line-height: 1.5; margin: 0 auto; padding: 1.5rem 1rem 4rem; max-width: 34rem; } .t { background: #fff3cd; color: #3d2f00; padding: .8rem 1rem; border-radius: .5rem; }</style>
+</head>
+<body>
+<h1>TEST B: Elektroinstallation (AT)</h1>
+<p class="t"><strong>Interní test. / Interner Test.</strong> Vyplňuj jen vymyšlené údaje. Stránka není nabídka služeb.</p>
+<form class="jbf" lang="de-AT" data-site="veselylab-com" data-form="gate4-elektro-at" data-version="1" data-api="https://forms.veselylab.com/api/submit" data-texts="{&quot;sending&quot;:&quot;Wird gesendet…&quot;,&quot;success&quot;:&quot;Vielen Dank, Ihre Anfrage wurde gesendet.&quot;,&quot;invalid&quot;:&quot;Bitte prüfen Sie Ihre Angaben.&quot;,&quot;rate_limited&quot;:&quot;Zu viele Versuche. Bitte versuchen Sie es in einer Minute erneut.&quot;,&quot;error&quot;:&quot;Das Senden ist fehlgeschlagen. Ihre Angaben sind noch da, bitte versuchen Sie es erneut.&quot;,&quot;wait&quot;:&quot;Bitte warten Sie, bis die Prüfung abgeschlossen ist, und versuchen Sie es erneut.&quot;,&quot;required&quot;:&quot;Dieses Feld ist erforderlich.&quot;,&quot;invalid_field&quot;:&quot;Bitte prüfen Sie diese Angabe.&quot;}" method="post" action="https://forms.veselylab.com/api/submit" novalidate>
+  <div class="jbf-f" data-key="building" data-kind="radio" data-required="1">
+    <fieldset aria-describedby="jbf-gate4-elektro-at-building-e"><legend>Gebäude</legend>
+      <label class="jbf-c"><input type="radio" name="f_building" value="house"> Haus</label>
+      <label class="jbf-c"><input type="radio" name="f_building" value="flat"> Wohnung</label></fieldset>
+    <small class="jbf-e" id="jbf-gate4-elektro-at-building-e"></small>
+  </div>
+  <div class="jbf-f" data-key="count" data-kind="value" data-required="1">
+    <label for="jbf-gate4-elektro-at-count">Anzahl der Räume</label><input id="jbf-gate4-elektro-at-count" name="f_count" aria-describedby="jbf-gate4-elektro-at-count-e" aria-required="true" type="number" step="1" inputmode="numeric" min="1" max="50">
+    <small class="jbf-e" id="jbf-gate4-elektro-at-count-e"></small>
+  </div>
+  <div class="jbf-f" data-key="phone" data-kind="value" data-required="1">
+    <label for="jbf-gate4-elektro-at-phone">Telefon</label><input id="jbf-gate4-elektro-at-phone" name="f_phone" aria-describedby="jbf-gate4-elektro-at-phone-e" aria-required="true" type="tel" maxlength="40" pattern="\+?[0-9 \(\)\/.\-]{5,40}" autocomplete="tel">
+    <small class="jbf-e" id="jbf-gate4-elektro-at-phone-e"></small>
+  </div>
+  <div class="jbf-hp" aria-hidden="true"><label>Bitte nicht ausfüllen <input name="website_hp" tabindex="-1" autocomplete="off"></label></div>
+  <div class="cf-turnstile" data-sitekey="0x4AAAAAAHF2xpO37lA7CBhG" data-language="de"></div>
+  <button type="submit" disabled>Absenden</button>
+  <p class="jbf-s" role="status" aria-live="polite">Das Formular benötigt JavaScript. Bitte aktivieren Sie es und laden Sie die Seite neu, falls die Schaltfläche inaktiv bleibt.</p>
+  <p class="jbf-n">Wir verwenden Ihre Angaben nur zur Bearbeitung Ihrer Anfrage. <a href="/gate4-test-at.html#datenschutz">Datenschutz</a></p>
+</form>
+<style>
+  .jbf { display: grid; gap: 1rem; max-width: 32rem; font: inherit; position: relative; }
+  .jbf-f, .jbf fieldset { display: grid; gap: .3rem; min-width: 0; }
+  .jbf fieldset { border: 0; margin: 0; padding: 0; }
+  .jbf legend { padding: 0; margin-bottom: .3rem; }
+  .jbf input, .jbf select, .jbf textarea, .jbf button { font: inherit; font-size: 1rem; padding: .7rem; box-sizing: border-box; width: 100%; }
+  .jbf input[type=radio], .jbf input[type=checkbox] { width: 1.25rem; height: 1.25rem; margin: 0; flex: none; }
+  .jbf-c { display: flex; gap: .6rem; align-items: flex-start; padding: .3rem 0; }
+  .jbf [aria-invalid=true] { outline: 2px solid #b3261e; }
+  .jbf-e { color: #b3261e; } .jbf-e:empty, .jbf-s:empty { display: none; }
+  .jbf-o { opacity: .7; }
+  .jbf-hp { position: absolute; left: -9999px; }
+  .jbf-s, .jbf-n { margin: 0; } .jbf-n { font-size: .875rem; }
+</style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+(() => {
+  for (const form of document.querySelectorAll("form.jbf:not([data-ready])")) {
+    form.dataset.ready = "1";
+    const t = JSON.parse(form.dataset.texts);
+    const button = form.querySelector("button[type=submit]");
+    const status = form.querySelector(".jbf-s");
+    const fields = [...form.querySelectorAll(".jbf-f")];
+    let key = null; // stejný klíč po celou dobu jednoho odeslání, i při opakování
+    const inputs = (f) => [...f.querySelectorAll("input, select, textarea")];
+    const read = (f) => {
+      const all = inputs(f);
+      if (f.dataset.kind === "many") return all.filter((i) => i.checked).map((i) => i.value);
+      if (f.dataset.kind === "one") return all[0].checked;
+      if (f.dataset.kind === "radio") return (all.find((i) => i.checked) || { value: "" }).value;
+      return all[0].value.trim();
+    };
+    const mark = (f, message) => {
+      f.querySelector(".jbf-e").textContent = message;
+      for (const i of inputs(f)) message ? i.setAttribute("aria-invalid", "true") : i.removeAttribute("aria-invalid");
+    };
+    const check = (f) => {
+      const value = read(f);
+      const bad = inputs(f).some((i) => !i.checkValidity());
+      const empty = value === "" || value === false || (Array.isArray(value) && !value.length);
+      return bad ? t.invalid_field : empty && f.dataset.required ? t.required : "";
+    };
+    const show = (wrong) => { if (wrong.length) inputs(wrong[0])[0].focus(); return wrong.length; };
+    form.addEventListener("input", (event) => {
+      key = null;
+      const f = event.target.closest(".jbf-f");
+      if (f) mark(f, "");
+    });
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      const wrong = fields.filter((f) => { const m = check(f); mark(f, m); return m; });
+      if (show(wrong)) { status.textContent = t.invalid; return; }
+      const token = new FormData(form).get("cf-turnstile-response");
+      if (!token) { status.textContent = t.wait; return; }
+      const answers = {};
+      for (const f of fields) {
+        const value = read(f);
+        if (value !== "" && value !== false && !(Array.isArray(value) && !value.length)) answers[f.dataset.key] = value;
+      }
+      key ??= crypto.randomUUID();
+      button.disabled = true;
+      status.textContent = t.sending;
+      let code = 0, body = null;
+      try {
+        const response = await fetch(form.dataset.api, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            site_id: form.dataset.site, form_id: form.dataset.form, form_version: Number(form.dataset.version),
+            idempotency_key: key, turnstile_token: token, website_hp: form.elements.website_hp.value, answers,
+          }),
+          signal: AbortSignal.timeout(20000),
+        });
+        code = response.status;
+        body = await response.json();
+      } catch { /* bez spojení */ }
+      if (code === 202) { form.reset(); key = null; }
+      if (code === 400 && body && Array.isArray(body.fields)) {
+        const refused = fields.filter((f) => body.fields.includes(f.dataset.key));
+        for (const f of refused) mark(f, t.invalid_field);
+        show(refused);
+      }
+      status.textContent = code === 202 ? t.success : code === 400 ? t.invalid : code === 429 ? t.rate_limited : t.error;
+      window.turnstile?.reset(form.querySelector(".cf-turnstile"));
+      button.disabled = false;
+    });
+    // Tlačítko zapne až připravený skript. Bez něj by prohlížeč odeslal formulář sám, mimo kontrolu.
+    status.textContent = "";
+    button.disabled = false;
+  }
+})();
+</script>
+<h2 id="datenschutz">Datenschutz</h2>
+<p>Interner Test von VeselyLab. Bitte keine echten Daten eingeben. Testdaten gehen nur an VeselyLab und werden gelöscht.</p>
+</body>
+</html>
